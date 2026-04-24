@@ -47,7 +47,7 @@ No installation needed. Add this to your `claude_desktop_config.json` (or equiva
 ## Development
 
 ```bash
-git clone https://github.com/smartcar/smartcar-mcp
+git clone https://github.com/thachdoSC/smartcar-mcp-test
 cd smartcar-mcp
 npm install
 npm run dev   # run from source

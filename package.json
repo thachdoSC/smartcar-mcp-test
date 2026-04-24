@@ -4,6 +4,12 @@
   "description": "MCP server for Smartcar vehicle API",
   "type": "module",
   "main": "dist/index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thachdoSC/smartcar-mcp-test"
+  },
+  "homepage": "https://github.com/thachdoSC/smartcar-mcp-test#readme",
+  "bugs": "https://github.com/thachdoSC/smartcar-mcp-test/issues",
   "bin": {
     "smartcar-mcp": "dist/index.js"
   },
